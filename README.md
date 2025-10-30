@@ -1,4 +1,4 @@
-# 👋 Olá! Eu sou o Érick Paiva
+# Hello, Eu sou o Érick Paiva.
 
 <div align="center">
   <a href="https://www.linkedin.com/in/érick-paiva-ba95ba245/" target="_blank">
